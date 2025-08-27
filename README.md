@@ -54,3 +54,8 @@
 - https://gitlab.com/datakral/Pardus-EYLUL
 - team mail : *datakraltech@gmail.com*
 
+
+![Bağış Yap](https://img.shields.io/badge/bağış-yap-yellow)
+![Desteğe Açık](https://img.shields.io/badge/desteğe-açık-blue)
+[![GitHub license](https://img.shields.io/github/license/kullanici/proje)](LICENSE)
+[![Sponsor](https://img.shields.io/badge/sponsor-ol-red)](https://buymeacoffee.com/kullaniciadi)
